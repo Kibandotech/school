@@ -1,0 +1,26 @@
+body{
+    text-align: center;
+    background-color: #dad1d1;
+    color: hsl(256, 82%, 49%);
+    border: 10px solid hsl(86, 92%, 48%);
+    margin: 20px;
+}
+h2{
+    color: hsl(0, 82%, 49%);
+    text-decoration: underline;
+    font-weight: bold;
+}
+h1{
+    text-shadow: 4px 4px 6px blue, -4px -4px 6px red;
+}
+.d1{
+    background-color: hsl(256, 82%, 49%);
+    color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+.d1:hover{
+    background-color: hsl(86, 92%, 48%);
+    color: black;
+}
