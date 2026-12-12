@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact | Kibando Tech School</title>
+        <link rel="stylesheet" href="contact.css">
+        <script src="contact.js" defer>
+
+        </script>
+       
+    </head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+        <span class="logo">KHS</span>
+        <span>
+            <strong>Kibando Tech School</strong>
+            <small>Learning Today, Leading Tomorrow</small>
+        </span>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="active" href="contact.html">Contact</a>
+    </nav>
+</header>
+
+
+<main>
+    <section class="page-banner">
+        <p>WE ARE HERE TO HELP</p>
+        <h1>Contact Us</h1>
+        <p>Reach out to our school office for enquiries and support.</p>
+    </section>
+
+<section class="contact-layout">
+    <div class="contact-info">
+        <h2>School information</h2>
+        <p><strong>Address:</strong> Kibando High School, Kampala, Uganda</p>
+        <p><strong>Telephone:</strong> +256 750 333 233</p>
+        <p><strong>Email:</strong> info@kibandohighshool.com</p>
+        <p><strong>Office hours:</strong> Monday–Friday, 8:00am–5:00pm</p>
+        <div class="map-placeholder">School location<br>
+            <small>Replace this area with the school's map or directions.</small>
+        </div>
+    </div>
+
+<form id="contactForm" class="form-card" novalidate>
+    <h2>Send us a message</h2>
+    <label>Full name<input id="contactName" type="text" required></label>
+    <label>Email address<input id="email" type="email" required></label>
+    <fieldset><legend>Subject of message</legend>
+        <label class="radio"><input type="radio" name="subject" value="Admission Inquiry" required> Admission Inquiry</label>
+        <label class="radio"><input type="radio" name="subject" value="Fee Inquiry"> Fee Inquiry</label>
+        <label class="radio"><input type="radio" name="subject" value="General Inquiry"> General Inquiry</label>
+        <label class="radio"><input type="radio" name="subject" value="Feedback"> Feedback</label>
+    </fieldset>
+    <label>Message<textarea id="message" rows="5" required></textarea></label>
+    <button type="submit">Submit message</button>
+    <p id="contactMessage" role="status"></p>
+</form>
+</section>
+</main>
+
+
+<footer>
+    <div>
+        <h3>Kibando High School</h3>
+        <p>Quality education for a brighter future.</p>
+    </div>
+
+    <div>
+        <h3>Quick links</h3>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    
+    <p class="copyright">© 2026 Kibando Tech School. All rights reserved.</p>
+</footer>
+
+<script>
+    alert("Welcom to Kibando High School websie");
+    
+</script>
+</body>
+</html>
